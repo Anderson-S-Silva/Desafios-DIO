@@ -1,0 +1,5 @@
+flask
+requests
+python-dotenv
+pytest
+azure-ai-translation-text
